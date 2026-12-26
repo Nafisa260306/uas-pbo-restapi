@@ -6,4 +6,4 @@ Repositori ini berisi implementasi REST API CRUD berbasis Python OOP (Flask + SQ
 - **Nama:** NAFISA NUR ANDRIYANI
 - **Mata Kuliah:** Pemrograman Berorientasi Objek #41
 - **Dosen Pengampu:** Ardian Webi Kirda, S.Kom., M.Eng
-- 
+  
